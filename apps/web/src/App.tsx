@@ -1,19 +1,23 @@
-import { Button } from "@workspace/ui/components/button"
+import { HoleBackground } from "@workspace/ui/components/animate-ui/components/backgrounds/hole";
 
 export function App() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="text-muted-foreground font-mono text-xs">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
-      </div>
-    </div>
+    <>
+      <HoleBackground className="w-dvw h-dvh" />
+
+      <section className="flex flex-col items-center justify-center gap-2 fixed inset-10 z-10">
+        <p className="mt-4 text-lg text-center text-neutral-800">
+          What can i do for you?
+        </p>
+
+        <h1 className="text-4xl font-bold text-center">
+          You are in Mirza's ecosystem
+        </h1>
+
+        <a href="https://mhmirzaei.ir" className="text-blue-500 underline mt-10">
+          Visit my website
+        </a>
+      </section>
+    </>
   )
 }
